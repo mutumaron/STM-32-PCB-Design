@@ -1,0 +1,22 @@
+# KiCad backups & autosaves
+*.bak
+*.kicad_prl
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*~
+_autosave*
+STM-32-backups/
+
+# Simulation outputs
+*.raw
+*.log
+*.net
+
+# Fabrication outputs
+*.gbr
+*.drl
+*.pos
+*.zip
+
+# Cache
+fp-info-cache
